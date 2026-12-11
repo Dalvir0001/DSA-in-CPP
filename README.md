@@ -134,6 +134,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Subarrays with K Different Integers
 - Minimum Window Substring
 - Minimum Window Subsequence
+- Subsequence After One Replacement
 
 ### Binary Trees
 - Creating Binary Tree
