@@ -214,6 +214,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Shortest Path in Directed Acyclic Graph
 - Shortest Path in an Undirected Graph
 - Word Ladder
+- Word Ladder II
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
