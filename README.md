@@ -215,6 +215,8 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Shortest Path in an Undirected Graph
 - Word Ladder
 - Word Ladder II
+- Dijkstra Algorithm Priority Queue
+- Dijkstra Algorithm Set
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
