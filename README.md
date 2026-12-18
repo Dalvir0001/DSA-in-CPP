@@ -219,6 +219,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Dijkstra Algorithm Set
 - Find All Groups of Farmland
 - Print Shortest Path
+- Shortest Path in Binary Matrix
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
