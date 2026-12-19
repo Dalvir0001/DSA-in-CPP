@@ -220,6 +220,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Find All Groups of Farmland
 - Print Shortest Path
 - Shortest Path in Binary Matrix
+- Path With Minimum Effort
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
