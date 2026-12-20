@@ -222,6 +222,8 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Shortest Path in Binary Matrix
 - Path With Minimum Effort
 - Cheapest Flights Within K Stops
+- Minimum multiplications to reach end
+- Number of ways to arrive at destination
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
