@@ -224,6 +224,8 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Cheapest Flights Within K Stops
 - Minimum multiplications to reach end
 - Number of ways to arrive at destination
+- Bellman ford algorithm
+- Floyd warshall algorithm
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
