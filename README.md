@@ -227,6 +227,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Bellman ford algorithm
 - Floyd warshall algorithm
 - Find the City With the Smallest Number of Neighbors at a Threshold Distance
+- Network Delay Time
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
