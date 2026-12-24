@@ -230,6 +230,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Network Delay Time
 - Swim in Rising Water
 - Prim's Algorithm
+- Kruskal's Algorithm
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
