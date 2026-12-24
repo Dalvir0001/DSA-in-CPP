@@ -229,6 +229,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Find the City With the Smallest Number of Neighbors at a Threshold Distance
 - Network Delay Time
 - Swim in Rising Water
+- Prim's Algorithm
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
