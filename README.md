@@ -231,6 +231,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Swim in Rising Water
 - Prim's Algorithm
 - Kruskal's Algorithm
+- Number of Operations to Make Network Connected
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
