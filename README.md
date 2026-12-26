@@ -233,6 +233,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Kruskal's Algorithm
 - Number of Operations to Make Network Connected
 - Accounts Merge
+- Number of Islands II
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
