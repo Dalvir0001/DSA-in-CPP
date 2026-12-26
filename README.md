@@ -232,6 +232,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Prim's Algorithm
 - Kruskal's Algorithm
 - Number of Operations to Make Network Connected
+- Accounts Merge
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
