@@ -235,6 +235,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Accounts Merge
 - Number of Islands II
 - Making A Large Island
+- Most Stones Removed with Same Row or Column
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
