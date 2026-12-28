@@ -236,6 +236,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Number of Islands II
 - Making A Large Island
 - Most Stones Removed with Same Row or Column
+- Kosaraju's algorithm
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
