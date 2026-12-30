@@ -241,6 +241,9 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Strongly Connected Components
 - Critical Connections in a Network
 
+### Dynamic Programming
+- Climbing Stairs
+
 ## 🎯 Goals
 - Master Data Structures and Algorithms
 - Improve Problem Solving Skills
@@ -261,7 +264,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 - Binary Trees ✅
 - Binary Search Trees ✅
 - Graphs ✅
-- Dynamic Programming ⏳
+- Dynamic Programming ✅
 
 ---
 ⭐ Regularly updating with new problems and optimized solutions.
