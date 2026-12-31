@@ -243,6 +243,7 @@ My DSA journey in C++ for placements. Uploading important problems, optimized so
 
 ### Dynamic Programming
 - Climbing Stairs
+- Frog Jump
 
 ## 🎯 Goals
 - Master Data Structures and Algorithms
